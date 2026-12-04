@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi portafolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+/* ENCABEZADO */
+header {
+    background: #17243a;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    color: #38bdf8;
+}
+
+/* FLEXBOX */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+    background: #1e293b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* CSS GRID */
+.contacto {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+}
+
+/* INFORMACIÓN */
+.informacion, .formulario {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.informacion p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* CAMPOS */
+.grupo {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+}
+
+textarea {
+    height: 130px;
+}
+
+/* BOTÓN */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 750px) {
+    .contacto {
+        grid-template-columns: 1fr;
+    }
+}
+
+footer {
+    background: #17243a;
+    padding: 25px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MI PORTAFOLIO WEB</h1>
+    <p>Bienvenido a mi espacio personal</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Sobre mí</a>
+    <a href="#">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<main class="contenedor">
+
+<section class="contacto" id="contacto">
+
+    <div class="informacion">
+        <h2>Contáctame</h2>
+
+        <p>
+        Gracias por visitar mi portafolio.
+        Puedes comunicarte conmigo mediante
+        el siguiente formulario.
+        </p>
+
+        <p>Correo: contacto@ejemplo.com</p>
+        <p>Ubicación: Colombia</p>
+        <p>Portafolio personal</p>
+    </div>
+
+    <div class="formulario">
+        <h2>Formulario de contacto</h2>
+
+        <form action="#" method="POST">
+
+            <div class="grupo">
+                <label>Nombre completo</label>
+                <input type="text" name="nombre"
+                placeholder="Escribe tu nombre" required>
+            </div>
+
+            <div class="grupo">
+                <label>Correo electrónico</label>
+                <input type="email" name="correo"
+                placeholder="Escribe tu correo" required>
+            </div>
+
+            <div class="grupo">
+                <label>Asunto</label>
+                <input type="text" name="asunto"
+                placeholder="Motivo del mensaje" required>
+            </div>
+
+            <div class="grupo">
+                <label>Mensaje</label>
+                <textarea name="mensaje"
+                placeholder="Escribe tu mensaje"
+                required></textarea>
+            </div>
+
+            <button type="submit">
+                Enviar mensaje
+            </button>
+
+        </form>
+    </div>
+
+</section>
+</main>
+
+<footer>
+    <p>© 2026 Mi portafolio web</p>
+</footer>
+
+</body>
+</html>
